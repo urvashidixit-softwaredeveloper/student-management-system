@@ -1,5 +1,3 @@
-# student-management-system
-Student Management System developed using Python, Tkinter and SQLite.
 # Student Management System
 
 A Python-based desktop application developed to manage student information and maintain records using an SQLite database.
